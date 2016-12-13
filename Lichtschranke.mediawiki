@@ -1,0 +1,1 @@
+The file <code>lichtschranke</code> works well. But it needs an serial monitor to work (or the plotter)
